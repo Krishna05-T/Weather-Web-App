@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+<link rel="stylesheet" href="/Weather-App/file/style.css">
+</head>
+<body>
+        <div class="card">
+            <div class="head">
+                <div class="IP" >
+                    <input type="text" id="inp" placeholder="Enter City" required>
+                </div>
+                <button class="search" id="scrBtn"><img src="/Weather-App/images/search.png" alt="" height="15px"></button>
+            </div>
+
+            <div class="show">
+                <div class="weaImg" id="wImg">
+                    <img id="weaImg" src="/Weather-App/images/clear.png" alt="" height="180px" >
+                </div>
+                
+                <div id="temp">22* C</div>
+                <div id="city">Bengaluru</div>
+            </div>
+            <div class="footer">
+                <div id="left">
+                    <span id="leftImg"><img src="/Weather-App/images/humidity.png" alt="" height="35px"></span>
+                    <span id="lefttemp">53%</span>
+                    <div id="leftshow">Humidity</div>
+                </div>
+                <div id="right">
+                    <span id="rightImg"><img src="/Weather-App/images/wind.png" alt="" height="35px"></span>
+                    <span id="righttemp">5.66 km/h</span>
+                    <div id="rightshow">Wind Speed</div>
+                </div>
+            </div>
+        </div>
+</body>
+<script src="/Weather-App/file/script.js"></script>
+</html>
